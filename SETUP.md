@@ -63,15 +63,15 @@ The Firestore database should have the following collections:
 
 #### Users Collection
 ```
-users/{userId}
-- name: string
-- email: string
-- phone: string
-- profileImage: string
-- addresses: array
-- favoriteRestaurants: array
-- createdAt: timestamp
-- updatedAt: timestamp
+Field	Type	Description
+name	string	The user's full name.
+email	string	The user's primary email address (often used for login).
+phone	string	The user's contact phone number.
+profileImage	string	A URL or path pointing to the user's profile picture.
+addresses	array	A list containing the user's saved physical addresses (e.g., for shipping or delivery).
+favoriteRestaurants	array	A list of references or IDs for the restaurants the user has marked as favorites.
+createdAt	timestamp	The date and time the user account was first created.
+updatedAt	timestamp	The date and time the user account or profile data was last modified.
 ```
 
 #### Restaurants Collection
